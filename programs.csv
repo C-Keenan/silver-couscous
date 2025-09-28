@@ -1,0 +1,10 @@
+type,value,action
+cmdline,helldivers2.exe,watch
+cmdline,arma3server.exe,watch
+cmdline,TslGame.exe,watch
+cmdline,ConanSandbox.exe,watch
+cmdline,RustClient.exe,watch
+cmdline,r5apex.exe,watch
+cmdline,DeadByDaylight.exe,watch
+cmdline,mecha_break.exe,watch
+cmdline,FactoryGameSteam.exe,watch
